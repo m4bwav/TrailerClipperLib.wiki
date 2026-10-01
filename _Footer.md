@@ -1,0 +1,1 @@
+This wiki describes TrailerClipper and TrailerClipper.Tool 2.0.0 and was last updated on 2026-09-30. Both packages are MIT licensed. Report problems in the [issues](https://github.com/m4bwav/TrailerClipperLib/issues).
